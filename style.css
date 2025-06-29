@@ -1,0 +1,92 @@
+.hero-image{
+   background-image: url(heroimage.jpg); 
+   -webkit-background-size:cover  ;
+   background-size: cover;
+   height: 100vh;
+   position: relative;
+}
+.hero-wrapper{
+
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-family: "Libertinus Mono", monospace;
+    
+}
+.hero-wrapper h1{
+    text-transform: uppercase;
+   font-size: 3rem;
+   letter-spacing: -1px;
+   word-spacing: -10px;
+   text-align: center;
+}
+.hero-wrapper p{
+    letter-spacing: -1px;
+    
+}
+.form-code .post-code{
+    display: block;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 2rem;
+    padding: 0.6rem;
+    border: none ;
+    outline: none;
+}
+.form-code button{
+    width: 40%;
+    text-align: center;
+    background-color:aqua;
+    color:black;
+    border: none;
+    border-radius: .3rem;
+    padding: .6rem;
+    margin: 1rem auto 0rem ;
+
+}
+.hero-wrapper span{
+    margin-left: 1.8rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: aqua;
+}
+.product{
+    width: 80%;
+    margin-left:auto ;
+    margin-right: auto;
+    margin-top: .5rem;
+}
+.product-list-item{
+    float: left;
+    width: 32%;
+    margin-left: .5rem;
+}
+.img-responsive
+{
+    max-width: 100%;
+}
+@media screen and (max-width : 700px) {
+    .product-list-item{
+        width: 100%;
+        float: none;
+    }
+} 
+    
+.product-list-item span{
+    color: red;
+    text-transform: uppercase;
+    font-weight: 300;
+
+}
+footer{
+    margin-top: 100px; 
+    
+    
+}
+footer p{
+    text-align:end;
+
+}
